@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rehan — Founder of DEABLO &amp; Developer</title>
+  <meta
+    name="description"
+    content="Official portfolio of Rehan — Founder of DEABLO, creator of Zero AI, and developer building web apps, custom AI tools, and practical software."
+  />
+  <meta property="og:title" content="Rehan — Founder of DEABLO &amp; Developer" />
+  <meta
+    property="og:description"
+    content="Explore projects by Rehan, including DEABLO, Zero AI, and custom web and software tools."
+  />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182032;
+      --text: #f3f6fc;
+      --muted: #9aa7bd;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.12), transparent 35%),
+                  radial-gradient(circle at top left, rgba(129, 140, 248, 0.12), transparent 35%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(11, 15, 23, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.3px;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 52px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.35rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: 1px solid var(--border);
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #07101d;
+      border: none;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Sections */
+    section {
+      padding: 44px 0;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 24px;
+      font-size: 0.96rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+      transform: translateY(-2px);
+    }
+
+    .card-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+    }
+
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+
+    .about-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      color: var(--muted);
+    }
+
+    .about-box strong {
+      color: var(--text);
+    }
+
+    .about-box p + p {
+      margin-top: 12px;
+    }
+
+    /* Contact */
+    .contact-box {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(129, 140, 248, 0.1));
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-top: 4px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 26px 0;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        gap: 14px;
+        font-size: 0.85rem;
+      }
+      .hero {
+        padding-top: 52px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Rehan<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="badge">Founder of DEABLO • Developer &amp; AI Builder</span>
+        <h1>Hi, I’m <span class="gradient-text">Rehan</span>.</h1>
+        <p>
+          I’m a developer and builder creating practical web applications, custom AI assistants,
+          and clean digital tools. I’m the founder of <strong>DEABLO</strong> and the creator of
+          <strong>Zero</strong>.
+        </p>
+        <div class="cta-row">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="https://github.com/rehandeablo-dotcom" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            GitHub Profile
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-sub">Who I am and what I focus on building.</p>
+        <div class="about-box">
+          <p>
+            My name is <strong>Rehan</strong>. I enjoy turning ideas into working software—ranging
+            from responsive web apps and backend utilities to personalized AI assistants.
+          </p>
+          <p>
+            I founded <strong>DEABLO</strong> to build custom websites and web experiences, and I created
+            <strong>Zero</strong>, an AI assistant built around fast responses, multi-provider routing,
+            and everyday usefulness.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Work</h2>
+        <p class="section-sub">Key ventures and projects I’ve built.</p>
+        <div class="grid">
+          <article class="card">
+            <span class="card-tag">Founder</span>
+            <h3>DEABLO</h3>
+            <p>
+              A web design and development venture focused on crafting clean, modern, and responsive
+              websites tailored for individuals, businesses, and local services.
+            </p>
+            <div class="tech-list">
+              <span class="pill">Web Design</span>
+              <span class="pill">HTML / CSS / JS</span>
+              <span class="pill">Custom Web Apps</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Creator</span>
+            <h3>Zero AI</h3>
+            <p>
+              A personal AI assistant application built with a Python/Flask backend, SQLite storage,
+              streaming responses, image support, and multi-model fallback routing.
+            </p>
+            <div class="tech-list">
+              <span class="pill">Python</span>
+              <span class="pill">Flask</span>
+              <span class="pill">SQLite</span>
+              <span class="pill">Multimodal AI</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Tools &amp; Web</span>
+            <h3>Web Utilities &amp; Experiments</h3>
+            <p>
+              Lightweight web tools, custom interfaces, and hands-on coding experiments built for speed,
+              simplicity, and practical everyday use.
+            </p>
+            <div class="tech-list">
+              <span class="pill">JavaScript</span>
+              <span class="pill">APIs</span>
+              <span class="pill">UI / UX</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Tech Stack</h2>
+        <p class="section-sub">Technologies I regularly work with.</p>
+        <div class="tech-list">
+          <span class="pill">Python</span>
+          <span class="pill">Flask</span>
+          <span class="pill">HTML5</span>
+          <span class="pill">CSS3</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">SQLite</span>
+          <span class="pill">Git &amp; GitHub</span>
+          <span class="pill">AI Integrations</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2 class="section-title">Get in Touch</h2>
+            <p>Email: <strong>rehandeablo@gmail.com</strong> — Reach out about DEABLO, Zero, or collaborations.</p>
+          </div>
+          <div class="cta-row">
+            <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Visit GitHub
+            </a>
+            <a href="mailto:rehandeablo@gmail.com" class="btn btn-secondary">
+              Send Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Rehan • Founder of DEABLO • Creator of Zero</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
